@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  background-color: rgb(130, 201, 214);
+}
+
+.myphoto img {
+  width: 150px;
+  height: auto;
+  border-radius: 8px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.aboutme {
+  position: absolute;
+  top: 20px;
+  left: 200px;
+  padding-right: 20px; /* กันข้อความชิดขอบขวาเกินไป */
+}
+
+/* ส่วนของปุ่มที่ต้องการให้มาอยู่ข้างล่าง */
+.btbnext {
+  position: fixed;    /* ใช้ fixed เพื่อให้ปุ่มเกาะหน้าจอไว้ตลอด */
+  bottom: 40px;       /* ระยะห่างจากขอบล่าง 40px */
+  left: 50%;          /* ดันมาที่กึ่งกลางจอ */
+ 
+  
+  /* สไตล์ของปุ่ม */
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* เพิ่มเงาให้ดูเด่นขึ้น */
+  z-index: 1000;     
+}
+
+.btbnext:hover {
+  background: #2980b9;
+}
